@@ -1,8 +1,8 @@
 Welcome to the jasvirsamra wiki!
 My hosted site
-***My online profile for jasvirsamra (hosted to github @jasvirsamra.github.io)***
-table of contents
-homepage 
+*# **My online profile for jasvirsamra (hosted to github @jasvirsamra.github.io)***
+## table of contents
+### homepage 
 projects
 social media
 installation
